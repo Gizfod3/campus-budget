@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+.env*.local
+.env
+*.tsbuildinfo
+
+# local helpers
+phone-qr.png
+campus-budget.zip
+.claude/

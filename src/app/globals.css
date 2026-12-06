@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: 245 246 250;
+    --card: 255 255 255;
+    --muted: 241 243 248;
+    --line: 229 231 238;
+    --fg: 17 24 39;
+    --sub: 107 114 128;
+    color-scheme: light;
+  }
+  .dark {
+    --bg: 11 15 25;
+    --card: 21 27 40;
+    --muted: 30 38 54;
+    --line: 39 48 66;
+    --fg: 241 243 248;
+    --sub: 148 158 178;
+    color-scheme: dark;
+  }
+  html { -webkit-tap-highlight-color: transparent; }
+  body {
+    @apply bg-bg font-sans text-fg antialiased;
+    font-feature-settings: "cv11", "ss01";
+    text-rendering: optimizeLegibility;
+  }
+  ::selection { background: rgb(99 102 241 / 0.2); }
+  *:focus-visible { outline-color: #6366F1; }
+}
+
+@layer utilities {
+  .num { font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+  .scrollbar-none { scrollbar-width: none; }
+  .scrollbar-none::-webkit-scrollbar { display: none; }
+  .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+  .pt-safe { padding-top: env(safe-area-inset-top); }
+}
+
+@keyframes fadeIn { from { opacity: 0 } to { opacity: 1 } }
+@keyframes fadeOut { from { opacity: 1 } to { opacity: 0 } }
+@keyframes modalIn { from { opacity: 0; transform: translate(-50%, -48%) scale(.97) } to { opacity: 1; transform: translate(-50%, -50%) scale(1) } }
+
+[data-radix-popper-content-wrapper] [data-state="open"] { animation-name: fadeIn !important; }
+
+.recharts-wrapper .recharts-surface { overflow: visible; }
+.recharts-tooltip-cursor { stroke: rgb(var(--line)); }
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: white !important; }
+  @page { size: A4; margin: 14mm; }
+}

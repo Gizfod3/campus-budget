@@ -1,0 +1,24 @@
+{
+  "name": "Campus Budget — Оюутны төсөв",
+  "short_name": "Campus Budget",
+  "description": "Мөнгөө ухаалгаар удирдаж, ирээдүйгээ бүтээ. Монгол оюутнуудад зориулсан төсөв, зардлын хяналт.",
+  "lang": "mn",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F5F6FA",
+  "theme_color": "#6366F1",
+  "categories": ["finance", "education", "productivity"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "Гүйлгээ", "url": "/transactions" },
+    { "name": "Сарын төсөв", "url": "/budget" },
+    { "name": "Санхүүгийн тайлан", "url": "/reports" }
+  ]
+}
